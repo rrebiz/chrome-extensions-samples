@@ -1,0 +1,31 @@
+{
+  "name": "superpowers",
+  "version": "1.0.0",
+  "description": "A complete software development methodology for coding agents.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/obra/superpowers.git"
+  },
+  "keywords": [
+    "superpowers",
+    "development",
+    "methodology",
+    "coding agents"
+  ],
+  "author": "Jesse Vincent",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^4.5.0",
+    "jest": "^27.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^7.32.0",
+    "prettier": "^2.5.0"
+  }
+}

@@ -1,3 +1,17 @@
+# Fail sistem dan editor
+*~
+*.DS_store
+**/*.swp
+
+# Dependencies dan folder build
+node_modules
+dist
+_archive
+third-party
+
+# Direktori pengujian & debugging
+_debug
+_metadata
 *~
 *.DS_store
 node_modules
